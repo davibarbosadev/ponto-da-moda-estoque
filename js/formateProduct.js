@@ -428,29 +428,6 @@ class ProductProcessor {
         return this.#normalizeStyleName(extractedStyle);
     }
 
-    // #extractSpecificPattern(normalizedPath) {
-    //     // Lista de padrões específicos para buscar
-    //     // Adicione novos padrões aqui conforme necessário
-    //     const specificPatterns = [
-    //         "MODA SONHO",
-    //         "PET",
-    //         "ACESSORIOS",
-    //         // Adicione mais padrões aqui no futuro:
-    //         // "PLUS SIZE",
-    //         // "GESTANTE",
-    //         // "PRAIA",
-    //     ];
-
-    //     // Verifica se algum padrão específico existe no caminho
-    //     for (const pattern of specificPatterns) {
-    //         if (normalizedPath.includes(pattern)) {
-    //             return pattern;
-    //         }
-    //     }
-
-    //     return null;
-    // }
-
     #extractSpecificPattern(normalizedPath) {
         const specificPatterns = [
             "MODA SONHO",
